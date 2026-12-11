@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Identify expired, not-yet-valid and soon-to-expire certificates from a normalized validity inventory.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Certificate IDs, validity timestamps, as-of time and warning window |
+| Output | Validity classifications and renewal timing information |
+| Limits | No live TLS connection, certificate parsing, chain validation or renewal. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py inventory.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Certificates #Expiration #Monitoring #Python #Tls #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Audit certificate validity windows and renewal deadlines from an offline normalized inventory.
 
 ## Usage (Python 3.10+)
